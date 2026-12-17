@@ -137,7 +137,7 @@ const PROJECTS = [
   {
   title: "Detector de Lengua de Señas en Tiempo Real - Visión por Computadora con TensorFlow",
   description:
-    "Proyecto completo que implementa un sistema de detección de lengua de señas en tiempo real usando la TensorFlow Object Detection API. Incluye flujo completo de trabajo: anotación, conversión de datos, entrenamiento, y detección en vivo por webcam.",
+    "Sistema de detección de lengua de señas en tiempo real con TensorFlow 2.10 y la Object Detection API. Flujo completo: anotación con LabelImg, generación de TFRecords, fine-tuning de un modelo del TensorFlow Model Zoo (20.000 pasos, pérdida final ~0,116) y detección en vivo por webcam con OpenCV.",
   github: "https://github.com/Sebastian-hass/RealTimeSignLangugeDetection.git",
   image: "/projects/sign_language_detector.webp", 
   tags: [TAGS.PYTHON, TAGS.TENSORFLOW, TAGS.NUMPY, TAGS.OBJECTDETECTIONAPI_TF]
@@ -145,7 +145,7 @@ const PROJECTS = [
   {
     title: "Predictor del S&P 500 con Machine Learning y Streamlit",
     description:
-      "Modelo de Machine Learning (XGBoost) que predice la dirección diaria del índice S&P 500. El modelo se entrena con datos históricos enriquecidos con indicadores del mercado japonés y tasas de interés de EE. UU. Incluye un riguroso backtesting y una aplicación web interactiva construida con Streamlit para visualizar la predicción más reciente.",
+      "Modelo de Machine Learning (XGBoost) que predice la dirección diaria del índice S&P 500, entrenado con datos históricos enriquecidos con el índice Nikkei y las tasas de interés de EE. UU. Backtesting en varios periodos históricos (precisión del 54,2% al 55,08% tras iterar) y una aplicación web en Streamlit con la predicción más reciente.",
     link: "https://s-p500-prediction-ml-model-kqrumr9rtexixf7bfhvnga.streamlit.app/", 
     github: "https://github.com/Sebastian-hass/S-P500-Prediction-ML-model.git",
     image: "/projects/app_prediccionS&P500_ML.png",
@@ -176,7 +176,7 @@ const PROJECTS = [
     link: "https://django-api-nqex.onrender.com/blogposts/",
     github: "https://github.com/Sebastian-hass/Django_API.git",
     image: "/projects/Django-API.png",
-    tags: [TAGS.PYTHON, TAGS.JAVASCRIPT, TAGS.CSS],
+    tags: [TAGS.PYTHON],
   },
   {
     title: "React Movie App - Aplicación de películas con React",
@@ -207,7 +207,7 @@ const PROJECTS = [
     <article class="flex flex-col space-x-0 space-y-8 group md:flex-row md:space-x-8 md:space-y-0">
   <div class="w-full md:w-1/2">
     <div class="relative flex flex-col items-center col-span-6 row-span-5 gap-8 transition duration-500 ease-in-out transform shadow-xl overflow-clip rounded-xl sm:rounded-xl md:group-hover:-translate-y-1 md:group-hover:shadow-2xl lg:border lg:border-gray-800 lg:hover:border-gray-700 lg:hover:bg-gray-800/50">
-      <img alt="Recién llegado vs 5 años en Nueva Zelanda" class="object-cover object-top w-full h-56 transition duration-500 sm:h-full md:scale-110 md:group-hover:scale-105" loading="lazy" src={image} />
+      <img alt={title} class="object-cover object-top w-full h-56 transition duration-500 sm:h-full md:scale-110 md:group-hover:scale-105" loading="lazy" src={image} />
     </div>
   </div>
 

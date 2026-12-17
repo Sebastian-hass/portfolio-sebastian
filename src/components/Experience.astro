@@ -3,74 +3,102 @@ import ExperienceItem from "./ExperienceItem.astro"
 import Link from "./icons/Link.astro"
 const EXPERIENCE = [
   {
-    date: "Agosto 2025",
-    title: "Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate",
-    company: "ORACLE University",
+    date: "Junio 2026 - Actualidad",
+    title: "Backend Engineer & Data Scientist",
+    company: "Delfos Energy - Barcelona",
     description:
-      "Certificación oficial que valida los conocimientos fundamentales en conceptos de Inteligencia Artificial y Machine Learning dentro de la infraestructura de Oracle Cloud (OCI)."
+      "Backend y plataforma de datos en Delfos Energy, plataforma de IA para monitorizar y operar portfolios de energía renovable (+15 GW monitorizados). Construyo servicios y pipelines que convierten datos de SCADA y fabricantes (OEMs) en información operativa: APIs con Python, orquestación de pipelines con Dagster, modelado y consultas en PostgreSQL, despliegue en Kubernetes y CI/CD en GitLab con code review en cada cambio."
   },
   {
-    date: "Agosto 2025",
-    title: "Oracle Cloud Infrastructure 2025 Certified Foundations Associate",
-    company: "ORACLE University",
+    date: "Septiembre 2025 - Junio 2026",
+    title: "Ingeniero de Software (Unity / Python)",
+    company: "INECO para ENAIRE - Barcelona",
     description:
-      "Certificación oficial que acredita las competencias en los servicios core de Oracle Cloud Infrastructure, incluyendo redes, almacenamiento, bases de datos y seguridad."
+      "Mantenimiento y evolución de GAMMASIM, el simulador de vuelo y control aéreo con el que se forman controladores en torres y centros de control de toda España. Mejoré la comunicación servidor-cliente un 70%, permití conectar 3 veces más clientes por simulación sin problemas de latencia y automaticé el despliegue en más de 400 máquinas de simulación."
   },
   {
     date: "Febrero 2024 - Marzo 2025",
-    title: "Desarrollador Backend Junior",
-    company: "Insumos Generales S.A. - Paraguay",
+    title: "Desarrollador Backend (Python)",
+    company: "Insumos Generales S.A. - Paraguay (remoto)",
     description:
-      "Migré y desplegué microservicios y APIs REST con Python, reduciendo los tiempos de respuesta en un 60%[cite: 1134]. [cite_start]Automaticé el web scraping con Selenium y la categorización de +25,000 productos con SQL, disminuyendo el esfuerzo manual en un 70% [cite: 1135] [cite_start]y la intervención humana en un 90%[cite: 1136]."
+      "Migré y desplegué microservicios y APIs REST con Python, reduciendo los tiempos de respuesta un 60%. Automaticé el web scraping con Selenium y BeautifulSoup (−70% de esfuerzo manual) y la categorización de más de 25.000 productos con SQL, reduciendo la intervención humana un 90%."
   },
   {
     date: "Febrero 2023 - Febrero 2024",
     title: "Jefe de Producción",
     company: "Primate Industria Publicitaria - Paraguay",
     description:
-      "Dirigí el ciclo completo de producción para más de 15 campañas simultáneas, logrando una tasa de entrega puntual del 98%[cite: 1140]. [cite_start]Optimicé el flujo de trabajo, mejorando la eficiencia del equipo en un 35% y edité más de 50 vídeos que aumentaron el engagement en un 40%[cite: 1143, 1141]."
+      "Dirigí el ciclo completo de producción de más de 15 campañas simultáneas con una tasa de entrega puntual del 98%. Optimicé el flujo de trabajo, mejorando la eficiencia del equipo un 35%, y edité más de 50 vídeos que aumentaron el engagement un 40%."
+  },
+  {
+    date: "Agosto 2025",
+    title: "Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate",
+    company: "Oracle",
+    description:
+      "Certificación oficial que valida los fundamentos de Inteligencia Artificial y Machine Learning en Oracle Cloud Infrastructure (OCI)."
+  },
+  {
+    date: "Agosto 2025",
+    title: "Oracle Cloud Infrastructure 2025 Certified Foundations Associate",
+    company: "Oracle",
+    description:
+      "Certificación oficial que acredita las competencias en los servicios core de OCI: redes, almacenamiento, bases de datos y seguridad."
+  },
+  {
+    date: "Agosto - Septiembre 2025",
+    title: "Diplomas de especialización (Fundae)",
+    company: "Fundación Estatal para la Formación en el Empleo",
+    description:
+      "Sistemas Cloud con AWS, Google Cloud y Azure (150 h) · Sistemas Gestores de Bases de Datos: MySQL, Oracle, SQL Server y MongoDB (150 h) · Lenguajes de Programación Web (150 h) · Gestión y Respuesta a Incidentes de Ciberseguridad: SIEM, OSINT, MITRE ATT&CK (86 h) · Metodologías Ágiles: Scrum, Kanban, SAFe y OKR (150 h)."
+  },
+  {
+    date: "Abril 2025",
+    title: "Python avanzado",
+    company: "LinkedIn Learning",
+    description:
+      "Curso de Python avanzado."
   },
   {
     date: "Mayo 2023",
     title: "Ganador del 1er Premio - Fotomàtiques",
     company: "ABEAM - Barcelona",
     description:
-      "Obtuve el primer premio en la categoría 'ESPO' del concurso de fotografía matemática, demostrando creatividad y habilidades analíticas en la intersección del arte y la ciencia[cite: 1167, 1169]."
+      "Primer premio en la categoría 'ESPO' del concurso de fotografía matemática, combinando creatividad y razonamiento matemático."
   },
-   {
+  {
     date: "Mayo 2023",
     title: "Participante - Proyecto 'Canvia el Teu Món'",
-    company: "ExE Empieza por educar - Barcelona",
+    company: "Fundación Empieza por Educar - Barcelona",
     description:
-      "Participé en un proyecto de impacto social y educativo en colaboración con empresas líderes como Amazon, Siemens y HPE[cite: 1171, 1174]."
+      "Proyecto de impacto social y educativo alineado con los ODS, en colaboración con empresas como Amazon, Siemens y HPE."
   },
   {
     date: "Junio 2022",
     title: "Diploma de Servicio Comunitario",
     company: "Fundació Champagnat - Barcelona",
     description:
-      "Reconocimiento por la participación activa en proyectos sociales del programa Aprenentatge Servei (ApS)[cite: 1177, 1179]."
+      "Reconocimiento por la participación activa en proyectos sociales del programa Aprenentatge Servei (ApS)."
   },
   {
-    date: "En Progreso - Graduación 2028",
+    date: "Septiembre 2024 - En curso",
     title: "Grado en Ingeniería Informática",
     company: "UOC (Universitat Oberta de Catalunya)",
     description:
-      "Cursando estudios superiores en ingeniería informática para profundizar en los fundamentos teóricos y prácticos del desarrollo de software, sistemas y redes."
+      "Algoritmia, arquitectura de software, bases de datos y sistemas operativos, en modalidad online."
   },
   {
-    date: "Finalizado",
-    title: "Técnico Superior en Desarrollo de Aplicaciones Web Fullstack con Python (HND)",
+    date: "Febrero 2024 - Junio 2025",
+    title: "Técnico Superior en Desarrollo de Aplicaciones Fullstack con Python",
     company: "CEPIBASE - Barcelona",
     description:
-      "Formación Profesional intensiva en desarrollo full stack, cubriendo desde el backend con Python y bases de datos, hasta el frontend con JavaScript y frameworks modernos."
+      "Formación en desarrollo full stack: backend con Python, Django, Flask y bases de datos (PostgreSQL, MySQL, MongoDB), frontend con JavaScript, y despliegue en la nube."
   },
   {
     date: "Finalizado",
     title: "Bachillerato Científico",
     company: "INS Pau Claris - Barcelona",
     description:
-      "Especialización en Matemáticas, Física y Química, sentando las bases para una carrera en ciencia y tecnología."
+      "Especialización en Matemáticas, Física y Química."
   },
 ];
 ---
